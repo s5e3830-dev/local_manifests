@@ -20,7 +20,7 @@
   <project name="proprietary_vendor_samsung_a13" path="vendor/samsung/a13" remote="s5e3830-dev" revision="main" clone-depth="1" />
 
   <!-- Kernel -->
-  <project name="langsdorffkernel-a13" path="kernel/samsung/a13" remote="s5e3830-dev" revision="no-oc-root" clone-depth="1" />
+  <project name="Kernel-6.12" path="kernel/samsung/a13" remote="Prakash29-arch" revision="lineage-24.0" clone-depth="1" />
 
   <!-- Kernel toolchain, same clang as the kernel CI -->
   <project name="clang-r450784d" path="prebuilts/clang/kernel/linux-x86/clang-r450784d" remote="gitlab-tejas101k" revision="master" clone-depth="1" />
