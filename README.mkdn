@@ -1,6 +1,6 @@
 # Device/Vendor/Kernel Manifest
 
-    git clone https://github.com/s5e3830-dev/local_manifests.git -b Mist .repo/local_manifests
+    git clone https://github.com/s5e3830-dev/local_manifests.git -b synkaeon .repo/local_manifests
 
 
 # Usage
