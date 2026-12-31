@@ -10,6 +10,9 @@
   <remote  name="lineage-s5e3830"
            fetch="https://github.com/LineageOS"
            revision="lineage-24.0" />
+  <remote  name="prakash29-arch"
+           fetch="https://github.com/Prakash29-arch" />
+
 
   <!-- Device -->
   <project name="android_device_samsung_s5e3830-common" path="device/samsung/s5e3830-common" remote="s5e3830-dev" revision="synkaeon" clone-depth="1" />
@@ -20,7 +23,7 @@
   <project name="proprietary_vendor_samsung_a13" path="vendor/samsung/a13" remote="s5e3830-dev" revision="main" clone-depth="1" />
 
   <!-- Kernel -->
-  <project name="Kernel-6.12" path="kernel/samsung/a13" remote="Prakash29-arch" revision="lineage-24.0" clone-depth="1" />
+  <project name="Kernel-6.12" path="kernel/samsung/a13" remote="prakash29-arch" revision="lineage-24.0" clone-depth="1" />
 
   <!-- Kernel toolchain, same clang as the kernel CI -->
   <project name="clang-r450784d" path="prebuilts/clang/kernel/linux-x86/clang-r450784d" remote="gitlab-tejas101k" revision="master" clone-depth="1" />
