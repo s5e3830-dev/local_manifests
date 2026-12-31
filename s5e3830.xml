@@ -10,6 +10,7 @@
   <remote  name="lineage-s5e3830"
            fetch="https://github.com/LineageOS"
            revision="lineage-24.0" />
+  
   <remote  name="prakash29-arch"
            fetch="https://github.com/Prakash29-arch" />
 
